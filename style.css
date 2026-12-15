@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap");
+
+:root {
+  color-scheme: dark;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  background: #141414;
+  color: #e5e2dc;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  max-width: 760px;
+  margin: auto;
+  padding: 32px 24px;
+}
+a {
+  color: #d9b78c;
+  text-underline-offset: 4px;
+}
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #444;
+  padding-bottom: 20px;
+}
+header a {
+  text-decoration: none;
+}
+main {
+  padding: 48px 0;
+}
+h1 {
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: clamp(1.9rem, 5vw, 3rem);
+  line-height: 1.12;
+  font-weight: normal;
+  margin: 0 0 24px;
+}
+h2 {
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 1.35rem;
+}
+p {
+  line-height: 1.8;
+}
+article p {
+  font-size: 1rem;
+}
+.meta {
+  color: #b6b0a7;
+  font-size: 0.9rem;
+}
+footer {
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  color: #b6b0a7;
+  font-size: 0.9rem;
+}
